@@ -1,0 +1,9 @@
+﻿Account ID: 17841440309864708
+Token: EAAU4bRtUz2QBQw4D29y...CvDt9gZDZD
+Available images: ['day_1_image.png']
+Using: c:\Users\UserK\sungyong\Arin Instagram Agent\Drafts\day_1_image.png
+Catbox URL: https://files.catbox.moe/3kpc0j.png
+
+POST https://graph.instagram.com/v23.0/17841440309864708/media
+Status: 400
+Response: {"error":{"message":"Invalid OAuth access token - Cannot parse access token","type":"OAuthException","code":190,"fbtrace_id":"AIa9ozujjC4Lmyqs5AFAW87"}}

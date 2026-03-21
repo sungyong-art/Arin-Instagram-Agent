@@ -1,0 +1,168 @@
+﻿[INFO] 주제 분석 및 캡션 생성 중: AI 에이전트 아린, 업무 복귀!
+python : Traceback (most rece
+nt call last):
+위치 줄:1 문자:1
++ python "Automator/main_auto
+mator.py" 2>&1 | Out-File -Fi
+lePath "Autom ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (Traceba  
+  ck (most recent call las   
+ t)::String) [], RemoteEx    
+ception
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+  File "C:\Users\UserK\sungyo
+ng\Arin Instagram Agent\Autom
+ator\main_automator.py", line
+ 150, in <module>
+    result = automator.run_da
+ily_task()
+  File "C:\Users\UserK\sungyo
+ng\Arin Instagram Agent\Autom
+ator\main_automator.py", line
+ 112, in run_daily_task
+    content = self.generate_c
+ontent(topic_info)
+  File "C:\Users\UserK\sungyo
+ng\Arin Instagram Agent\Autom
+ator\main_automator.py", line
+ 66, in generate_content
+    response = self.client.mo
+dels.generate_content(
+        model="gemini-2.0-fla
+sh",
+        contents=prompt,
+        config=types.Generate
+ContentConfig(response_mime_t
+ype="application/json")
+    )
+  File "C:\Users\UserK\AppDat
+a\Local\Programs\Python\Pytho
+n314\Lib\site-packages\google
+\genai\models.py", line 5474,
+ in generate_content
+    response = self._generate
+_content(
+        model=model, contents
+=contents, config=parsed_conf
+ig
+    )
+  File "C:\Users\UserK\AppDat
+a\Local\Programs\Python\Pytho
+n314\Lib\site-packages\google
+\genai\models.py", line 4214,
+ in _generate_content
+    response = self._api_clie
+nt.request(
+        'post', path, request
+_dict, http_options
+    )
+  File "C:\Users\UserK\AppDat
+a\Local\Programs\Python\Pytho
+n314\Lib\site-packages\google
+\genai\_api_client.py", line 
+1396, in request
+    response = self._request(
+http_request, http_options, s
+tream=False)
+  File "C:\Users\UserK\AppDat
+a\Local\Programs\Python\Pytho
+n314\Lib\site-packages\google
+\genai\_api_client.py", line 
+1232, in _request
+    return self._retry(self._
+request_once, http_request, s
+tream)  # type: ignore[no-any
+-return]
+           ~~~~~~~~~~~^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^
+  File "C:\Users\UserK\AppDat
+a\Local\Programs\Python\Pytho
+n314\Lib\site-packages\tenaci
+ty\__init__.py", line 470, in
+ __call__
+    do = self.iter(retry_stat
+e=retry_state)
+  File "C:\Users\UserK\AppDat
+a\Local\Programs\Python\Pytho
+n314\Lib\site-packages\tenaci
+ty\__init__.py", line 371, in
+ iter
+    result = action(retry_sta
+te)
+  File "C:\Users\UserK\AppDat
+a\Local\Programs\Python\Pytho
+n314\Lib\site-packages\tenaci
+ty\__init__.py", line 413, in
+ exc_check
+    raise retry_exc.reraise()
+          ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\UserK\AppDat
+a\Local\Programs\Python\Pytho
+n314\Lib\site-packages\tenaci
+ty\__init__.py", line 184, in
+ reraise
+    raise self.last_attempt.r
+esult()
+          ~~~~~~~~~~~~~~~~~~~
+~~~~~^^
+  File "C:\Users\UserK\AppDat
+a\Local\Programs\Python\Pytho
+n314\Lib\concurrent\futures\_
+base.py", line 443, in result
+    return self.__get_result(
+)
+           ~~~~~~~~~~~~~~~~~^
+^
+  File "C:\Users\UserK\AppDat
+a\Local\Programs\Python\Pytho
+n314\Lib\concurrent\futures\_
+base.py", line 395, in __get_
+result
+    raise self._exception
+  File "C:\Users\UserK\AppDat
+a\Local\Programs\Python\Pytho
+n314\Lib\site-packages\tenaci
+ty\__init__.py", line 473, in
+ __call__
+    result = fn(*args, **kwar
+gs)
+  File "C:\Users\UserK\AppDat
+a\Local\Programs\Python\Pytho
+n314\Lib\site-packages\google
+\genai\_api_client.py", line 
+1209, in _request_once
+    errors.APIError.raise_for
+_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\UserK\AppDat
+a\Local\Programs\Python\Pytho
+n314\Lib\site-packages\google
+\genai\errors.py", line 134, 
+in raise_for_response
+    cls.raise_error(response.
+status_code, response_json, r
+esponse)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^
+  File "C:\Users\UserK\AppDat
+a\Local\Programs\Python\Pytho
+n314\Lib\site-packages\google
+\genai\errors.py", line 159, 
+in raise_error
+    raise ClientError(status_
+code, response_json, response
+)
+google.genai.errors.ClientErr
+or: 429 RESOURCE_EXHAUSTED. {
+'error': {'code': 429, 'messa
+ge': 'Your project has exceed
+ed its spending cap.', 'statu
+s': 'RESOURCE_EXHAUSTED'}}
